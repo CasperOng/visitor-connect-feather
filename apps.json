@@ -22,12 +22,12 @@
       },
       "versions": [
         {
-          "version": "1.0.373",
-          "buildVersion": "373",
-          "date": "2026-11-23",
-          "localizedDescription": "Version 1.0.373 (build 373) · Codemagic",
-          "downloadURL": "https://raw.githubusercontent.com/CasperOng/visitor-connect-feather/main/ipas/VisitorConnect-unsigned.ipa?version=1.0.373&build=373",
-          "size": 702107,
+          "version": "1.0.401",
+          "buildVersion": "401",
+          "date": "2026-12-08",
+          "localizedDescription": "Version 1.0.401 (build 401) · Codemagic",
+          "downloadURL": "https://raw.githubusercontent.com/CasperOng/visitor-connect-feather/main/ipas/VisitorConnect-unsigned.ipa?version=1.0.401&build=401",
+          "size": 702108,
           "minOSVersion": "17.0"
         }
       ]
